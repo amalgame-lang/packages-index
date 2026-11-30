@@ -84,7 +84,7 @@ category    = "database"
 [[package]]
 name        = "mqtt"
 url         = "github.com/amalgame-lang/amalgame-messaging-mqtt"
-description = "MQTT 3.1.1 client over raw TCP. Pure-protocol, no vendored lib. QoS 0 in v1."
+description = "MQTT 3.1.1 client over TCP or TLS. Pure-protocol, no MQTT client lib. v0.3.0: binary payloads, QoS 1, retained messages, last will, user / password, TLS (CA, client certificate, server name checked), keep-alive while waiting, messages queued during acknowledgements."
 tier        = "official"
 maintainer  = "amalgame-lang"
 license     = "Apache-2.0"
@@ -676,6 +676,11 @@ required-amalgame = ">=0.5.0"
 package           = "mqtt"
 tag               = "v0.2.0"
 required-amalgame = ">=0.5.0"
+
+[[version]]
+package           = "mqtt"
+tag               = "v0.3.0"
+required-amalgame = ">=0.8.58"
 
 [[version]]
 package           = "duckdb"
