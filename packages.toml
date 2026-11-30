@@ -2584,7 +2584,7 @@ required-amalgame = ">=0.8.52"
 [[package]]
 name        = "modbus"
 url         = "github.com/amalgame-lang/amalgame-modbus"
-description = "Modbus TCP client (FC 01-06, 16 ; int16 / int32 / float32 decoding with or without word swap ; timeouts, exceptions, reconnect) and a Modbus TCP server that plays a PLC for tests and demos. Plain C, no libmodbus. Linux, macOS, Windows."
+description = "Modbus TCP and Modbus RTU client (FC 01-06, 16 ; int16 / int32 / float32 decoding with or without word swap ; timeouts, exceptions, reconnect). v0.2.0 : RTU on a serial port (RS-485 / RS-232, Linux, macOS, Windows) or over TCP through a serial gateway, CRC, inter-frame silence, several devices on one line. A server that plays a PLC for tests and demos, over TCP or RTU. Plain C, no libmodbus."
 tier        = "official"
 maintainer  = "amalgame-lang"
 license     = "Apache-2.0"
@@ -2593,6 +2593,11 @@ category    = "hardware"
 [[version]]
 package           = "modbus"
 tag               = "v0.1.0"
+required-amalgame = ">=0.8.52"
+
+[[version]]
+package           = "modbus"
+tag               = "v0.2.0"
 required-amalgame = ">=0.8.52"
 
 [[version]]
