@@ -2722,3 +2722,19 @@ required-amalgame = ">=0.8.58"
 package           = "oncall"
 tag               = "v0.3.0"
 required-amalgame = ">=0.8.58"
+
+# ── Added: amalgame-bacnet ────────────────────────────────
+
+[[package]]
+name        = "bacnet"
+url         = "github.com/amalgame-lang/amalgame-bacnet"
+description = "BACnet/IP client (Who-Is / I-Am discovery, ReadPropertyMultiple with a ReadProperty fallback, WriteProperty with priority and relinquish, object list with names and units, errors in words) and a device simulator for tests and demos, over the codecs of bacnet-stack 1.7.0 (vendored amalgamation, GPL-2.0-or-later WITH GCC-exception-2.0). Linux, macOS, Windows."
+tier        = "official"
+maintainer  = "amalgame-lang"
+license     = "Apache-2.0 AND GPL-2.0-or-later WITH GCC-exception-2.0"
+category    = "hardware"
+
+[[version]]
+package           = "bacnet"
+tag               = "v0.1.0"
+required-amalgame = ">=0.8.52"
