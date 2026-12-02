@@ -2722,3 +2722,19 @@ required-amalgame = ">=0.8.58"
 package           = "oncall"
 tag               = "v0.3.0"
 required-amalgame = ">=0.8.58"
+
+# ── Added: amalgame-iec104 ────────────────────────────────
+
+[[package]]
+name        = "iec104"
+url         = "github.com/amalgame-lang/amalgame-iec104"
+description = "IEC 60870-5-104 client (controlling station : link kept by a thread with STARTDT, general interrogation, S-frames and TESTFR ; spontaneous changes with quality and CP56Time2a time tags ; confirmed commands) and a controlled station simulator for tests and demos. Plain C, no lib60870. Linux, macOS, Windows."
+tier        = "official"
+maintainer  = "amalgame-lang"
+license     = "Apache-2.0"
+category    = "hardware"
+
+[[version]]
+package           = "iec104"
+tag               = "v0.1.0"
+required-amalgame = ">=0.8.52"
