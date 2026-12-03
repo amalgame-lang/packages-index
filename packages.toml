@@ -300,7 +300,7 @@ category    = "framework"
 [[package]]
 name        = "yaml"
 url         = "github.com/amalgame-lang/amalgame-yaml"
-description = "Pure-Amalgame YAML 1.2 subset reader: block mappings + sequences + scalars (bool/int/float/string)."
+description = "Pure-Amalgame YAML 1.2 subset reader: block mappings + sequences + scalars (bool/int/float/string). v0.1.1 : source line and raw text of each value, ParseDocument reports duplicate keys and the line where parsing stopped ; an apostrophe inside a key or value no longer drops the rest of the block."
 tier        = "official"
 maintainer  = "amalgame-lang"
 license     = "Apache-2.0"
@@ -750,6 +750,11 @@ required-amalgame = ">=0.8.58"
 [[version]]
 package           = "yaml"
 tag               = "v0.1.0"
+required-amalgame = ">=0.7.7"
+
+[[version]]
+package           = "yaml"
+tag               = "v0.1.1"
 required-amalgame = ">=0.7.7"
 
 [[version]]
