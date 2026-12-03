@@ -2770,3 +2770,19 @@ category    = "hardware"
 package           = "iec104"
 tag               = "v0.1.0"
 required-amalgame = ">=0.8.52"
+
+# ── Added: amalgame-dnp3 ─────────────────────────────────
+
+[[package]]
+name        = "dnp3"
+url         = "github.com/amalgame-lang/amalgame-dnp3"
+description = "DNP3 (IEEE 1815) master over TCP (link kept by a thread : integrity and event polls, unsolicited responses, multi-fragment responses, restart bit cleared, clock set ; every static, event and packed variation of binaries, counters and analogs ; CROB and analog output controls, direct or select-before-operate) and outstation simulator, pure C, no opendnp3 — Linux, macOS, Windows"
+tier        = "official"
+maintainer  = "amalgame-lang"
+license     = "Apache-2.0"
+category    = "hardware"
+
+[[version]]
+package           = "dnp3"
+tag               = "v0.1.0"
+required-amalgame = ">=0.8.52"
