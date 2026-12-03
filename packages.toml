@@ -2722,3 +2722,19 @@ required-amalgame = ">=0.8.58"
 package           = "oncall"
 tag               = "v0.3.0"
 required-amalgame = ">=0.8.58"
+
+# ── Added: amalgame-s7 ────────────────────────────────────
+
+[[package]]
+name        = "s7"
+url         = "github.com/amalgame-lang/amalgame-s7"
+description = "Siemens S7 client (S7comm over ISO-on-TCP, port 102) : read and write data blocks, flags, inputs and outputs of S7-300 / 400 / 1200 / 1500 CPUs (BOOL, BYTE, INT, WORD, DINT, DWORD, REAL, LREAL), PDU negotiated, long reads split in jobs, reconnect, refusals in words. A server that plays a PLC for tests and demos. Plain C, no snap7. Linux, macOS, Windows."
+tier        = "official"
+maintainer  = "amalgame-lang"
+license     = "Apache-2.0"
+category    = "hardware"
+
+[[version]]
+package           = "s7"
+tag               = "v0.1.0"
+required-amalgame = ">=0.8.52"
