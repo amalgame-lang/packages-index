@@ -219,7 +219,7 @@ category    = "framework"
 [[package]]
 name        = "math"
 url         = "github.com/amalgame-lang/amalgame-math"
-description = "Pure-Amalgame Math facade: sqrt/sin/cos/pow/log + constants + integer math + IsPrime + float checks."
+description = "Pure-Amalgame Math facade: sqrt/sin/cos/pow/log + constants + integer math + IsPrime + float checks. v0.2.0 : float → int (RoundI, TruncI, FloorI, CeilI)."
 tier        = "official"
 maintainer  = "amalgame-lang"
 license     = "Apache-2.0"
@@ -715,6 +715,11 @@ required-amalgame = ">=0.7.6"
 [[version]]
 package           = "math"
 tag               = "v0.1.0"
+required-amalgame = ">=0.7.6"
+
+[[version]]
+package           = "math"
+tag               = "v0.2.0"
 required-amalgame = ">=0.7.6"
 
 [[version]]
