@@ -2223,6 +2223,11 @@ tag               = "v0.8.0"
 required-amalgame = ">=0.7.6"
 
 [[version]]
+package           = "crypto"
+tag               = "v0.9.0"
+required-amalgame = ">=0.7.6"
+
+[[version]]
 package           = "net-webpush"
 tag               = "v0.1.0"
 required-amalgame = ">=0.8.58"
