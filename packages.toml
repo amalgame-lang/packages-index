@@ -246,7 +246,7 @@ category    = "framework"
 [[package]]
 name        = "logging"
 url         = "github.com/amalgame-lang/amalgame-logging"
-description = "Pure-Amalgame logging facade: 4 levels (Debug/Info/Warn/Error) + UTC ISO 8601 timestamps + optional file sink."
+description = "Pure-Amalgame logging facade: 4 levels (Debug/Info/Warn/Error) + UTC ISO 8601 timestamps + optional file sink, structured JSON lines with fields (v0.3.0)."
 tier        = "official"
 maintainer  = "amalgame-lang"
 license     = "Apache-2.0"
@@ -2811,3 +2811,8 @@ required-amalgame = ">=0.8.40"
 package           = "sqlite"
 tag               = "v0.5.0"
 required-amalgame = ">=0.8.40"
+
+[[version]]
+package           = "logging"
+tag               = "v0.3.0"
+required-amalgame = ">=0.8.98"
