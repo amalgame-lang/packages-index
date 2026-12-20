@@ -57,7 +57,7 @@ schema-version = 1
 [[package]]
 name        = "sqlite"
 url         = "github.com/amalgame-lang/amalgame-database-sqlite"
-description = "SQLite 3 binding via vendored amalgamation. Public-domain upstream, no libsqlite3-dev needed."
+description = "SQLite 3 binding via vendored amalgamation. Public-domain upstream, no libsqlite3-dev needed. Parameter binding, transactions and typed result sets (Query, GetInt / GetFloat / GetBool / IsNull)."
 tier        = "official"
 maintainer  = "amalgame-lang"
 license     = "Apache-2.0"
@@ -129,7 +129,7 @@ category    = "database"
 [[package]]
 name        = "postgresql"
 url         = "github.com/amalgame-lang/amalgame-database-postgresql"
-description = "PostgreSQL binding — dynamic-linked to system libpq, no vendored lib. First package to exercise the dynamic-link manifest pattern."
+description = "PostgreSQL binding — dynamic-linked to system libpq, no vendored lib. Parameter binding ($1), transactions and typed result sets (Query, GetInt / GetFloat / GetBool / IsNull)."
 tier        = "official"
 maintainer  = "amalgame-lang"
 license     = "Apache-2.0"
@@ -2801,3 +2801,13 @@ category    = "hardware"
 package           = "dnp3"
 tag               = "v0.1.0"
 required-amalgame = ">=0.8.52"
+
+[[version]]
+package           = "postgresql"
+tag               = "v0.4.0"
+required-amalgame = ">=0.8.40"
+
+[[version]]
+package           = "sqlite"
+tag               = "v0.5.0"
+required-amalgame = ">=0.8.40"
