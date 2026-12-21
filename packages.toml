@@ -399,7 +399,7 @@ category    = "network"
 [[package]]
 name        = "net-smtp"
 url         = "github.com/amalgame-lang/amalgame-net-smtp"
-description = "Minimal SMTP client — send transactional mail over implicit TLS (port 465)."
+description = "SMTP client — send transactional mail (text/HTML + attachments) over implicit TLS (465) or STARTTLS (587), auto-selected by port ; the relay certificate is verified (chain + host name, since v0.2.11 — before, none was checked and the password could be read by anyone standing in for the relay). OpenSSL transport + a fluent Mail builder."
 tier        = "official"
 maintainer  = "amalgame-lang"
 license     = "Apache-2.0"
