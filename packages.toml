@@ -138,7 +138,7 @@ category    = "database"
 [[package]]
 name        = "mysql"
 url         = "github.com/amalgame-lang/amalgame-database-mysql"
-description = "MySQL / MariaDB binding — dynamic-linked to system libmariadb. Works against MariaDB ≥ 10.x and MySQL ≥ 5.7 (shared wire protocol)."
+description = "MySQL / MariaDB binding — dynamic-linked to system libmariadb. Works against MariaDB ≥ 10.x and MySQL ≥ 5.7 (shared wire protocol). Parameter binding (?), transactions and typed result sets (Query, GetInt / GetFloat / GetBool / IsNull)."
 tier        = "official"
 maintainer  = "amalgame-lang"
 license     = "Apache-2.0"
@@ -147,7 +147,7 @@ category    = "database"
 [[package]]
 name        = "mssql"
 url         = "github.com/amalgame-lang/amalgame-database-mssql"
-description = "Microsoft SQL Server binding — dynamic-linked to unixODBC + MS ODBC Driver. Works against SQL Server 2017+, Azure SQL Database, and Azure SQL Managed Instance."
+description = "Microsoft SQL Server binding — dynamic-linked to unixODBC + MS ODBC Driver. Works against SQL Server 2017+, Azure SQL Database, and Azure SQL Managed Instance. Parameter binding (?), transactions and typed result sets (Query, GetInt / GetFloat / GetBool / IsNull)."
 tier        = "official"
 maintainer  = "amalgame-lang"
 license     = "Apache-2.0"
@@ -156,7 +156,7 @@ category    = "database"
 [[package]]
 name        = "oracle"
 url         = "github.com/amalgame-lang/amalgame-database-oracle"
-description = "Oracle Database binding — dynamic-linked to Oracle Instant Client (OCI). Works against any release supported by the installed Instant Client (typically 19c, 21c, 23ai)."
+description = "Oracle Database binding — dynamic-linked to Oracle Instant Client (OCI). Works against any release supported by the installed Instant Client (typically 19c, 21c, 23ai). Parameter binding (:1), transactions and typed result sets (Query, GetInt / GetFloat / GetBool / IsNull)."
 tier        = "official"
 maintainer  = "amalgame-lang"
 license     = "Apache-2.0"
@@ -2881,3 +2881,18 @@ required-amalgame = ">=0.8.58"
 package           = "web"
 tag               = "v0.43.1"
 required-amalgame = ">=0.8.72"
+
+[[version]]
+package           = "mysql"
+tag               = "v0.4.0"
+required-amalgame = ">=0.8.40"
+
+[[version]]
+package           = "mssql"
+tag               = "v0.4.0"
+required-amalgame = ">=0.8.40"
+
+[[version]]
+package           = "oracle"
+tag               = "v0.4.0"
+required-amalgame = ">=0.8.40"
