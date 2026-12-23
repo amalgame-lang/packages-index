@@ -2921,3 +2921,8 @@ required-amalgame = ">=0.8.58"
 package           = "postgresql"
 tag               = "v0.5.2"
 required-amalgame = ">=0.8.40"
+
+[[version]]
+package           = "web"
+tag               = "v0.44.0"
+required-amalgame = ">=0.8.72"
