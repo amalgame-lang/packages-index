@@ -327,7 +327,7 @@ category    = "framework"
 [[package]]
 name        = "net-websocket"
 url         = "github.com/amalgame-lang/amalgame-net-websocket"
-description = "RFC 6455 WebSocket client: text frames, plain TCP, in-process SHA-1 + Base64 (no OpenSSL needed)."
+description = "RFC 6455 WebSocket client: text frames, ws:// and wss:// (TLS via amalgame-tls, client certificates), subprotocols, handshake headers and Basic auth, receive timeout."
 tier        = "official"
 maintainer  = "amalgame-lang"
 license     = "Apache-2.0"
