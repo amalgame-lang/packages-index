@@ -2957,3 +2957,46 @@ category    = "framework"
 package           = "captcha"
 tag               = "v0.1.0"
 required-amalgame = ">=0.7.7"
+
+[[version]]
+package           = "net-http"
+tag               = "v0.35.0"
+required-amalgame = ">=0.8.58"
+
+[[version]]
+package           = "net-websocket"
+tag               = "v0.2.0"
+required-amalgame = ">=0.8.39"
+
+[[package]]
+name        = "ev-ocpp"
+url         = "github.com/amalgame-lang/amalgame-ev-ocpp"
+description = "OCPP-J 1.6, 2.0.1 and 2.1 central system (CSMS) for EV charging stations: typed messages and schema validation, security profiles 0-3 (Basic auth, TLS, client certificates), failure containment, per-station limits, graceful shutdown, station simulator."
+tier        = "official"
+maintainer  = "amalgame-lang"
+license     = "Apache-2.0"
+category    = "network"
+
+[[version]]
+package           = "ev-ocpp"
+tag               = "v0.1.0"
+required-amalgame = ">=0.9.5"
+
+[[version]]
+package           = "ev-ocpp"
+tag               = "v0.2.0"
+required-amalgame = ">=0.9.5"
+
+[[package]]
+name        = "ev-ocpi"
+url         = "github.com/amalgame-lang/amalgame-ev-ocpi"
+description = "OCPI 2.1.1, 2.2.1 and 2.3.0 for the charge point operator (CPO) role: credentials handshake, Locations / Sessions / CDRs / Tariffs sender, Tokens and Commands receiver, typed objects and validation, in-memory and PostgreSQL stores, OCPP bridge example."
+tier        = "official"
+maintainer  = "amalgame-lang"
+license     = "Apache-2.0"
+category    = "network"
+
+[[version]]
+package           = "ev-ocpi"
+tag               = "v0.1.0"
+required-amalgame = ">=0.9.5"
