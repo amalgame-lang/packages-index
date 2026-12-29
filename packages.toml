@@ -3025,3 +3025,8 @@ required-amalgame = ">=0.8.58"
 package           = "ev-ocpp"
 tag               = "v0.2.2"
 required-amalgame = ">=0.9.5"
+
+[[version]]
+package           = "net-http"
+tag               = "v0.36.1"
+required-amalgame = ">=0.8.58"
