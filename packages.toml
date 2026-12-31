@@ -129,7 +129,7 @@ category    = "database"
 [[package]]
 name        = "postgresql"
 url         = "github.com/amalgame-lang/amalgame-database-postgresql"
-description = "PostgreSQL binding — dynamic-linked to system libpq, no vendored lib. Parameter binding ($1), transactions and typed result sets (Query, GetInt / GetFloat / GetBool / IsNull), non-blocking queries in async fibers and a connection pool (OpenPool / Acquire / Release / PoolQuery)."
+description = "PostgreSQL binding — dynamic-linked to system libpq, no vendored lib. Parameter binding ($1), transactions and typed result sets (Query, GetInt / GetFloat / GetBool / IsNull), non-blocking queries in async fibers, a connection pool (OpenPool / Acquire / Release / PoolQuery), LISTEN / NOTIFY, COPY bulk load and prepared statements (QueryCached)."
 tier        = "official"
 maintainer  = "amalgame-lang"
 license     = "Apache-2.0"
@@ -3035,3 +3035,8 @@ required-amalgame = ">=0.8.58"
 package           = "net-curl"
 tag               = "v0.1.2"
 required-amalgame = ">=0.8.31"
+
+[[version]]
+package           = "postgresql"
+tag               = "v0.6.0"
+required-amalgame = ">=0.8.40"
