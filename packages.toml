@@ -3045,3 +3045,8 @@ required-amalgame = ">=0.8.40"
 package           = "net-http"
 tag               = "v0.37.0"
 required-amalgame = ">=0.8.58"
+
+[[version]]
+package           = "net-http"
+tag               = "v0.38.0"
+required-amalgame = ">=0.8.58"
