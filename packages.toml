@@ -3085,3 +3085,8 @@ required-amalgame = ">=0.8.72"
 package           = "net-http"
 tag               = "v0.38.2"
 required-amalgame = ">=0.8.58"
+
+[[version]]
+package           = "postgresql"
+tag               = "v0.6.1"
+required-amalgame = ">=0.8.40"
