@@ -3135,3 +3135,18 @@ required-amalgame = ">=0.8.72"
 package           = "web"
 tag               = "v0.45.4"
 required-amalgame = ">=0.8.72"
+
+[[version]]
+package           = "net-http"
+tag               = "v0.38.5"
+required-amalgame = ">=0.8.58"
+
+[[version]]
+package           = "auth"
+tag               = "v0.2.1"
+required-amalgame = ">=0.8.72"
+
+[[version]]
+package           = "net-webdav"
+tag               = "v0.8.2"
+required-amalgame = ">=0.8.72"
