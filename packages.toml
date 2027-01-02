@@ -3110,3 +3110,23 @@ required-amalgame = ">=0.8.58"
 package           = "web"
 tag               = "v0.45.3"
 required-amalgame = ">=0.8.72"
+
+[[version]]
+package           = "tls"
+tag               = "v0.3.8"
+required-amalgame = ">=0.8.39"
+
+[[version]]
+package           = "net-imap"
+tag               = "v0.2.20"
+required-amalgame = ">=0.8.72"
+
+[[version]]
+package           = "net-pop3"
+tag               = "v0.2.5"
+required-amalgame = ">=0.8.72"
+
+[[version]]
+package           = "net-smtp-server"
+tag               = "v0.5.2"
+required-amalgame = ">=0.8.72"
